@@ -1,0 +1,1 @@
+Modelo de dominio (tipos de datos, entidades). Puede encontrar una breve descripción en los [Tips de la semana](https://www.coursera.org/learn/pruebas-automatizadas-software/supplement/xjgTI/para-tener-en-cuenta-esta-semana) [10 puntos]

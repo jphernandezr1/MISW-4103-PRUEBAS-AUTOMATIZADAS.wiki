@@ -1,18 +1,19 @@
 N° | Funcionalidad | Descripción
 -- | -- | --
-1 | Publicar y administrar contenido | Permite crear, editar y organizar publicaciones de blog y páginas estáticas en un mismo lugar, facilitando la gestión de todo el contenido desde el panel de administración.
-2 | Editor de texto enriquecido (Koenig) | Ofrece un editor intuitivo basado en bloques, donde es fácil añadir texto, imágenes, galerías, videos y más, sin necesidad de editar código HTML.
-3 | Etiquetas y organización temática | Ayuda a clasificar y agrupar contenidos usando etiquetas, para que los lectores puedan navegar por temas o secciones de forma más sencilla.
-4 | Personalización de temas | Permite cambiar el aspecto y estilo visual de tu sitio mediante temas hechos con Handlebars. Puedes usar un tema existente o crear uno propio para reflejar tu marca.
-5 | Sistema de membresías | Posibilita que los usuarios se registren como miembros, ya sea de forma gratuita o mediante suscripciones de pago, con la opción de configurar varios niveles de acceso.
-6 | Suscripciones y pagos con Stripe | Integra fácilmente Stripe para ofrecer planes de pago recurrentes o pagos únicos, gestionando a tus suscriptores y su facturación directamente dentro de Ghost.
-7 | Envío de boletines por correo | Transforma tus publicaciones en boletines que se envían automáticamente a tus suscriptores por email, de manera que se mantengan siempre al día con tus novedades.
-8 | Comentarios nativos (beta) | Permite que tus miembros dejen comentarios en las publicaciones. Podrás moderar o aprobar los comentarios desde el propio panel de administración.
-9 | Gestión de roles y permisos | Ofrece la posibilidad de asignar diferentes roles (Propietario, Administrador, Editor, Autor, etc.) para que cada miembro del equipo tenga acceso a las funciones que le correspondan.
-10 | Programar y usar borradores | Da la opción de guardar contenido como borrador y revisar antes de publicar. También permite programar la fecha y hora exactas para que las publicaciones se publiquen automáticamente.
-11 | SEO y redes sociales | Incluye campos integrados para optimizar el SEO, así como las etiquetas de Twitter y Facebook, de forma que tu contenido se comparta correctamente en redes sociales.
-12 | API y modo Headless | Permite utilizar Ghost como un backend y aprovechar sus APIs para integrar contenido en otras aplicaciones o sitios web, separando la lógica de la capa de presentación.
-13 | Integraciones y Webhooks | Se conecta con servicios externos (como Zapier o Slack) y permite configurar webhooks que se activan cuando creas, actualizas o publicas contenido, facilitando la automatización de tareas.
-14 | Portal de suscripción | Ofrece un widget prediseñado para que los visitantes puedan registrarse o suscribirse directamente desde tu sitio, sin necesidad de programar un formulario desde cero.
-15 | Colaboración multi-autor | Facilita que varios autores contribuyan a un mismo proyecto. Cada uno puede ver y gestionar su propio contenido, mientras los administradores tienen una visión global y control total del sitio.
+1 | Publicar y administrar contenido | Permite crear, editar y organizar publicaciones de blog y páginas estáticas desde un panel de administración unificado para llevar un control completo de todo el contenido.
+2 | Editor de texto (Koenig) | Ofrece un editor basado en bloques que facilita la incorporación de texto, imágenes, galerías y videos sin tener que preocuparse por el HTML.
+3 | Etiquetas y organización por temas y etiquetas | Facilita la clasificación y agrupación de contenido con etiquetas, de modo que lectores y visitantes puedan descubrir contenido relacionado con mayor facilidad.
+4 | Personalización de temas | Permite cambiar el aspecto del sitio utilizando temas basados en Handlebars, con la opción de emplear un tema existente o diseñar uno propio para reflejar la identidad de la marca.
+5 | Sistema de membresías | Ofrece la posibilidad de habilitar un sistema de registro para miembros, tanto en formato gratuito como de pago, con diferentes niveles de acceso según la estrategia de cada proyecto.
+6 | Suscripciones y pagos con Stripe | Se integra con Stripe para gestionar pagos recurrentes o únicos, simplificando la administración de suscriptores y la facturación desde la misma interfaz.
+7 | Envío de boletines por correo | Permite convertir las publicaciones en boletines que se envían automáticamente a los suscriptores, manteniéndolos al tanto de las últimas novedades.
+8 | Comentarios nativos (beta) | Ofrece la opción de habilitar comentarios nativos para los miembros, con controles de moderación o aprobación en el panel de administración.
+9 | Gestión de roles y permisos | Permite asignar diversos roles (Propietario, Administrador, Editor, Autor, etc.), de forma que cada miembro del equipo tenga los accesos y permisos adecuados a su función.
+10 | Programar y usar borradores | Facilita la creación de borradores para su posterior revisión, así como la programación de publicaciones para que se publiquen automáticamente en el momento deseado.
+11 | SEO y redes sociales | Incluye campos específicos para optimizar el SEO y configurar metadatos en redes sociales, asegurando que el contenido se vea correctamente al compartirse en plataformas como Twitter o Facebook.
+12 | API y modo Headless | Proporciona APIs que permiten integrar el contenido con aplicaciones externas o construir frontends personalizados, separando la lógica del contenido de la capa de presentación.
+13 | Integraciones y Webhooks | Ofrece la opción de configurar integraciones con servicios de terceros (como Zapier o Slack) y establecer webhooks que se activen en eventos como publicación, actualización o eliminación de contenido.
+14 | Portal de suscripción | Incluye un widget prediseñado que muestra opciones de suscripción, tanto gratuitas como de pago, sin la necesidad de programar un formulario desde cero.
+15 | Colaboración multi-autor | Permite trabajar con varios autores en la misma publicación; cada autor gestiona su propio contenido, mientras que un administrador conserva una visión global y el control general del sitio.
+16 | Permite integracion de codigo propio | Permite agregar codigo propio a través de inyeccion de codigo.
 

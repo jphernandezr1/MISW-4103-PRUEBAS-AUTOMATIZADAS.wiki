@@ -1,0 +1,1 @@
+Modelo de GUI del sistema (interfaces y transiciones). Puede encontrar una breve descripción en los [Tips de la semana](https://www.coursera.org/learn/pruebas-automatizadas-software/supplement/xjgTI/para-tener-en-cuenta-esta-semana) [15 puntos]

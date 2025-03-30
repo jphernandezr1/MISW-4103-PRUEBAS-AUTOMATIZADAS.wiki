@@ -1,15 +1,13 @@
 # PRUEBAS EXPLORATORIAS
 
 ## Aplicación bajo pruebas (APB)
-Nombre del APB: `<Nombre del APB>`
+Nombre del APB: `Ghost`
 
 ## Versión/Hash commit
-`<Versión y hash del commit en el repo>`
+`a1eb39f v5.115.1`
 
 ## Ambiente de pruebas
-En el caso de una app web: `<browser, versión, configuración de máquina y viewport inicial>`  
-En el caso de una app móvil: `<sistema operativo y versión, dispositivo>`  
-En el caso de una app de escritorio: `<sistema operativo y versión, especificaciones máquina, resolución>`  
+`Browser: Chrome 134, Sistema Operativo: Windows 11, Viewport inicial: http://localhost:2368`
 
 ---
 

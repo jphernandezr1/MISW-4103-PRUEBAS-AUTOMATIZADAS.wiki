@@ -7,7 +7,7 @@ Nombre del APB: `Ghost`
 `v5.115.1 a1eb39f`
 
 ## Ambiente de pruebas
-`Browser: Chrome 134, Sistema Operativo: Windows 11, Viewport inicial: http://localhost:2368`
+`Browser: Chrome 134, Sistema Operativo: Windows 11, MacOS 15.3.2, Viewport inicial: http://localhost:2368`
 
 ---
 

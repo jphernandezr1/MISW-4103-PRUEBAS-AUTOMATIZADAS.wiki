@@ -4,7 +4,7 @@
 Nombre del APB: `Ghost`
 
 ## Versión/Hash commit
-`a1eb39f v5.115.1`
+`v5.115.1 a1eb39f`
 
 ## Ambiente de pruebas
 `Browser: Chrome 134, Sistema Operativo: Windows 11, Viewport inicial: http://localhost:2368`

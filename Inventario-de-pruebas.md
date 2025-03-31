@@ -37,11 +37,19 @@ Nombre del APB: `Ghost`
 | 20 | 30/03/25 | Oscar Saraza | Crear página | Funcional | Positivo| Previsualización de nueva página durante su creación | [Video](https://github.com/user-attachments/assets/7fa4fc91-8d90-4f61-a2b0-257bd7e2f945) |  |
 | 21 | 30/03/25 | Oscar Saraza | Editar página | Funcional | Positivo| Modificar el título de una página | [Video](https://github.com/user-attachments/assets/e620f1bf-8751-40f0-bcc6-fac380461020) |  |
 | 22 | 30/03/25 | Oscar Saraza | Editar página | Funcional | Positivo| Modificar el contenido de una página | [Video](https://github.com/user-attachments/assets/5cd4c321-6ddf-47fb-a9e9-8f20ade2efcb) |  |
-| 23 | 30/03/25 | Alejandro Gonzalez | Dark Mode (Modo Oscuro) | Funcional | Positivo | Modificar el color la interfaz | [Video](https://github.com/user-attachments/assets/5cd4c321-6ddf-47fb-a9e9-8f20ade2efcb) |  |
-| 24 | 30/03/25 | Alejandro Gonzalez | Crear publicación (post) | Funcional | Positivo | Creación de una nueva publicación | [Video](https://github.com/user-attachments/assets/5cd4c321-6ddf-47fb-a9e9-8f20ade2efcb) |  |
-| 25 | 30/03/25 | Alejandro Gonzalez | Crear publicación (post) | Funcional | Positivo | Es posible crear una publicación sin nombre | [Video](https://github.com/user-attachments/assets/5cd4c321-6ddf-47fb-a9e9-8f20ade2efcb) |  |
-| 26 | 30/03/25 | Alejandro Gonzalez | Editar publicación (post) | Funcional | Positivo | Modificar el nombre de una publicación | [Video](https://github.com/user-attachments/assets/5cd4c321-6ddf-47fb-a9e9-8f20ade2efcb) |  |
-| 27 | 30/03/25 | Alejandro Gonzalez | Editar publicación (post) | Funcional | Positivo | Modificar el contenido de una publicación| [Video](https://github.com/user-attachments/assets/5cd4c321-6ddf-47fb-a9e9-8f20ade2efcb) |  |
-| 28 | 30/03/25 | Alejandro Gonzalez | Actualizar perfil de usuario (Staff) | Funcional | Positivo | Modificar el nombre de usuario| [Video](https://github.com/user-attachments/assets/5cd4c321-6ddf-47fb-a9e9-8f20ade2efcb) |  |
-| 29 | 30/03/25 | Alejandro Gonzalez | Actualizar perfil de usuario (Staff) | Funcional | Positivo | Modificar el email de usuario| [Video](https://github.com/user-attachments/assets/5cd4c321-6ddf-47fb-a9e9-8f20ade2efcb) |  |
-| 30 | 30/03/25 | Alejandro Gonzalez | Actualizar perfil de miembro (Member) | Funcional | Positivo | Modificar el nombre de un miembro | [Video](https://github.com/user-attachments/assets/5cd4c321-6ddf-47fb-a9e9-8f20ade2efcb) |  |
+| 23 | 30/03/25 | Alejandro Gonzalez | Dark Mode (Modo Oscuro) | Funcional | Positivo | Modificar el color la interfaz | [Video](https://github.com/user-attachments/assets/4dc0fda1-c6e9-4ace-b5b6-2f965391fa1d) |  |
+| 24 | 30/03/25 | Alejandro Gonzalez | Crear publicación (post) | Funcional | Positivo | Creación de una nueva publicación | [Video](https://github.com/user-attachments/assets/5e2c46ba-9720-4033-b74e-aa3bac2e7fb9) |  |
+| 25 | 30/03/25 | Alejandro Gonzalez | Crear publicación (post) | Funcional | Positivo | Es posible crear una publicación sin nombre | [Video](https://github.com/user-attachments/assets/45a2055f-3da2-4134-afe9-d2418e283284) |  |
+| 26 | 30/03/25 | Alejandro Gonzalez | Editar publicación (post) | Funcional | Positivo | Modificar el nombre de una publicación | [Video](https://github.com/user-attachments/assets/ddf1ebaf-ad4a-4cc2-abb2-14dc7a0f616c) |  |
+| 27 | 30/03/25 | Alejandro Gonzalez | Editar publicación (post) | Funcional | Positivo | Modificar el contenido de una publicación| [Video](https://github.com/user-attachments/assets/a2f98ceb-3f7c-4221-a5a9-2cf3b363e7fb) |  |
+| 28 | 30/03/25 | Alejandro Gonzalez | Actualizar perfil de usuario (Staff) | Funcional | Positivo | Modificar el nombre de usuario| [Video](https://github.com/user-attachments/assets/a1db6d79-ee29-4309-98bb-b61fb7717c8d) |  |
+| 29 | 30/03/25 | Alejandro Gonzalez | Actualizar perfil de usuario (Staff) | Funcional | Positivo | Modificar el email de usuario| [Video](https://github.com/user-attachments/assets/e1cbec81-a661-474f-bb4e-1619ec85c271) |  |
+| 30 | 30/03/25 | Alejandro Gonzalez | Actualizar perfil de miembro (Member) | Funcional | Positivo | Modificar el nombre de un miembro | [Video](https://github.com/user-attachments/assets/80bc9d87-48fe-4a8f-b57c-c6797952b475) |  |
+
+
+
+
+
+
+
+
